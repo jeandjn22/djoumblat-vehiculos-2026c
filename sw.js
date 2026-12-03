@@ -1,6 +1,6 @@
 // sw.js
 
-const CACHE_NAME = "rendicar-shell-v3";
+const CACHE_NAME = "rendicar-shell-v4";
 
 const APP_SHELL_ASSETS = [
     "./",
