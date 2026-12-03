@@ -1,8 +1,0 @@
-<svg xmlns="http://w3.org" viewBox="0 0 320 160">
-  <rect width="320" height="160" rx="12" fill="#e2e8f0"/>
-  <path d="M55 108 L62 52 L225 52 L262 78 L266 108 Z" fill="#3b82f6"/>
-  <path d="M74 60 L218 60 L242 78 L74 78 Z" fill="#dbeafe"/>
-  <circle cx="96" cy="110" r="18" fill="#0f172a"/><circle cx="96" cy="110" r="8" fill="#94a3b8"/>
-  <circle cx="226" cy="110" r="18" fill="#0f172a"/><circle cx="226" cy="110" r="8" fill="#94a3b8"/>
-  <text x="160" y="146" font-family="sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle">VAN</text>
-</svg>
