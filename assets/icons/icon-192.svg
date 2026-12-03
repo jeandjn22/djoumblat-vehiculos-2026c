@@ -1,0 +1,7 @@
+<svg xmlns="http://w3.org" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="36" fill="#0f172a"/>
+  <path d="M36 122 L52 86 L96 76 L140 86 L156 122 Z" fill="#2563eb"/>
+  <circle cx="62" cy="126" r="16" fill="#f8fafc"/>
+  <circle cx="130" cy="126" r="16" fill="#f8fafc"/>
+  <text x="96" y="54" font-family="sans-serif" font-size="22" font-weight="bold" fill="#60a5fa" text-anchor="middle">RendiCar</text>
+</svg>

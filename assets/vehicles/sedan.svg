@@ -1,0 +1,8 @@
+<svg xmlns="http://w3.org" viewBox="0 0 320 160">
+  <rect width="320" height="160" rx="12" fill="#e2e8f0"/>
+  <path d="M55 105 L75 72 L135 60 L205 60 L245 80 L270 88 L270 108 L55 108 Z" fill="#2563eb"/>
+  <path d="M92 74 L136 65 L196 65 L226 78 Z" fill="#dbeafe"/>
+  <circle cx="95" cy="110" r="18" fill="#0f172a"/><circle cx="95" cy="110" r="8" fill="#94a3b8"/>
+  <circle cx="230" cy="110" r="18" fill="#0f172a"/><circle cx="230" cy="110" r="8" fill="#94a3b8"/>
+  <text x="160" y="146" font-family="sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle">SEDÁN</text>
+</svg>
