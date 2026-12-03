@@ -1,0 +1,8 @@
+<svg xmlns="http://w3.org" viewBox="0 0 320 160">
+  <rect width="320" height="160" rx="12" fill="#e2e8f0"/>
+  <path d="M55 105 L68 55 L195 55 L235 76 L268 84 L268 108 L55 108 Z" fill="#0284c7"/>
+  <path d="M80 62 L188 62 L215 76 L80 76 Z" fill="#e0f2fe"/>
+  <circle cx="95" cy="110" r="20" fill="#0f172a"/><circle cx="95" cy="110" r="9" fill="#94a3b8"/>
+  <circle cx="228" cy="110" r="20" fill="#0f172a"/><circle cx="228" cy="110" r="9" fill="#94a3b8"/>
+  <text x="160" y="146" font-family="sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle">SUV</text>
+</svg>

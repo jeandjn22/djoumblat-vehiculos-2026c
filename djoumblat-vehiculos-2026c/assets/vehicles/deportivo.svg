@@ -1,0 +1,8 @@
+<svg xmlns="http://w3.org" viewBox="0 0 320 160">
+  <rect width="320" height="160" rx="12" fill="#e2e8f0"/>
+  <path d="M48 106 L72 82 L130 66 L195 66 L248 84 L274 92 L274 108 L48 108 Z" fill="#dc2626"/>
+  <path d="M128 71 L188 71 L222 83 L112 83 Z" fill="#fee2e2"/>
+  <circle cx="94" cy="108" r="18" fill="#0f172a"/><circle cx="94" cy="108" r="8" fill="#94a3b8"/>
+  <circle cx="232" cy="108" r="18" fill="#0f172a"/><circle cx="232" cy="108" r="8" fill="#94a3b8"/>
+  <text x="160" y="146" font-family="sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle">DEPORTIVO</text>
+</svg>
